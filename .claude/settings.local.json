@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/d/laragon/laragon/bin/mysql/mysql-8.4.3-winx64/bin/mysql.exe\" -u root -h 127.0.0.1 -e \"USE hannasa_db; SELECT id_produk, nama_produk, stok FROM produk WHERE id_produk=1; SELECT id_pesanan, kode_pesanan, total_harga, status_pesanan FROM pesanan; SELECT * FROM keranjang;\")"
+    ]
+  }
+}
